@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fishi. Разработка сайтов, Telegram-ботов, Telegram Mini Apps и Discord-ботов. Python, C++, C#, Rust, Lua." />
+  <meta property="og:title" content="Fishi | Разработка сайтов, ботов и Telegram Mini Apps" />
+  <meta property="og:description" content="Fishi. Разработка сайтов, Telegram-ботов, Telegram Mini Apps и Discord-ботов. Python, C++, C#, Rust, Lua." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Fishi | Разработка сайтов, ботов и Telegram Mini Apps</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+  <canvas class="field-canvas" id="fieldCanvas" aria-hidden="true"></canvas>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-cube" aria-hidden="true"></span>
+        <span>Fishi</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Навигация">
+        <a href="#about" class="nav-link">О себе</a>
+        <a href="#stack" class="nav-link">Навыки</a>
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#work" class="nav-link">Портфолио</a>
+        <a href="#contact" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Переключить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn burger" id="burgerBtn" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta-row reveal">
+          <div class="status-pill">
+            <span class="status-led"></span>
+            <span>Открыт к заказам · Цена договорная</span>
+          </div>
+          <span class="coords-tag">DEV // PYTHON · C++ · C# · RUST · LUA</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line-wrap"><span class="line-inner">Fishi. Разработка</span></span>
+          <span class="line-wrap"><span class="line-inner">сайтов, <span class="hl-text">ботов</span> и</span></span>
+          <span class="line-wrap"><span class="line-inner">Telegram Mini Apps.</span></span>
+        </h1>
+
+        <div class="hero-lower reveal">
+          <p class="hero-desc">
+            Создаю быстрые веб-сайты, Telegram и Discord ботов, мини-приложения внутри Telegram и прикладной софт под ключ. Подбираю стек под конкретную задачу и доводжу проект до релиза.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary magnetic">
+              <span>Связаться</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a href="#work" class="btn btn-secondary magnetic">
+              <span>Смотреть проекты</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-metrics spotlight-group reveal">
+          <div class="metric-card spotlight-card">
+            <span class="metric-kicker">Специализация</span>
+            <strong class="metric-val">Сайты, TG Mini Apps, Боты</strong>
+          </div>
+          <div class="metric-card spotlight-card">
+            <span class="metric-kicker">Основной стек</span>
+            <strong class="metric-val">Python, C++, C#, Rust, Lua</strong>
+          </div>
+          <div class="metric-card spotlight-card">
+            <span class="metric-kicker">Оценка проекта</span>
+            <strong class="metric-val">Договорная, зависит от объёма</strong>
+          </div>
+          <a href="https://t.me/LokoToco" target="_blank" rel="noopener noreferrer" class="metric-card spotlight-card metric-link">
+            <span class="metric-kicker">Быстрая связь</span>
+            <strong class="metric-val">Telegram @LokoToco ↗</strong>
+          </a>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>WEB DEVELOPMENT</span>
+          <i>✦</i>
+          <span>TELEGRAM BOTS</span>
+          <i>✦</i>
+          <span>TELEGRAM MINI APPS</span>
+          <i>✦</i>
+          <span>DISCORD BOTS</span>
+          <i>✦</i>
+          <span>PYTHON</span>
+          <i>✦</i>
+          <span>C++</span>
+          <i>✦</i>
+          <span>C#</span>
+          <i>✦</i>
+          <span>RUST</span>
+          <i>✦</i>
+          <span>LUA</span>
+          <i>✦</i>
+          <span>PORTFOLIO SITES</span>
+          <i>✦</i>
+          <span>MONO AUDIO PLAYER</span>
+          <i>✦</i>
+          <span>WEB DEVELOPMENT</span>
+          <i>✦</i>
+          <span>TELEGRAM BOTS</span>
+          <i>✦</i>
+          <span>TELEGRAM MINI APPS</span>
+          <i>✦</i>
+          <span>DISCORD BOTS</span>
+          <i>✦</i>
+          <span>PYTHON</span>
+          <i>✦</i>
+          <span>C++</span>
+          <i>✦</i>
+          <span>C#</span>
+          <i>✦</i>
+          <span>RUST</span>
+          <i>✦</i>
+          <span>LUA</span>
+          <i>✦</i>
+          <span>PORTFOLIO SITES</span>
+          <i>✦</i>
+          <span>MONO AUDIO PLAYER</span>
+          <i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">01 / О СЕБЕ</span>
+          <h2>Инженерный подход к разработке</h2>
+        </div>
+
+        <div class="about-bento spotlight-group">
+          <article class="bento-card bento-main spotlight-card reveal">
+            <div class="bento-badge">Fishi · Full-Cycle Dev</div>
+            <h3>Проектирую и собираю цифровые продукты с нуля</h3>
+            <p>
+              Меня зовут <strong>Fishi</strong>. Я разрабатываю современные адаптивные сайты, Telegram-ботов, Telegram Mini Apps, Discord-ботов и программные модули на <strong>Python, C++, C#, Rust и Lua</strong>.
+            </p>
+            <p>
+              Работаю напрямую с заказчиком: помогаю структурировать идею в понятное техническое задание, выбираю оптимальную архитектуру и создаю аккуратный интерфейс, который одинаково плавно работает на смартфоне и десктопе. Открыт к сотрудничеству, стоимость рассчитывается индивидуально под объём задачи.
+            </p>
+          </article>
+
+          <div class="bento-col">
+            <article class="bento-card spotlight-card reveal">
+              <div class="bento-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <h4>Гибкий выбор технологий</h4>
+              <p>От быстрого прототипирования на Python и Web до высоконагруженных модулей на C++ и Rust.</p>
+            </article>
+
+            <article class="bento-card spotlight-card reveal">
+              <div class="bento-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </div>
+              <h4>Адаптация под Telegram и Web</h4>
+              <p>Интерфейсы проектируются по принципу mobile-first и идеально встраиваются в Telegram Mini Apps.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">02 / НАВЫКИ</span>
+          <h2>Языки программирования</h2>
+        </div>
+
+        <div class="skills-grid spotlight-group">
+          <article class="skill-tile spotlight-card reveal">
+            <div class="skill-head">
+              <span class="skill-code">01 · PY</span>
+              <span class="skill-tag">Async & Bots</span>
+            </div>
+            <h3>Python</h3>
+            <p>Telegram-боты, Discord-боты, бэкенд для Mini Apps, автоматизация и интеграции с API.</p>
+          </article>
+
+          <article class="skill-tile spotlight-card reveal">
+            <div class="skill-head">
+              <span class="skill-code">02 · CPP</span>
+              <span class="skill-tag">High Speed</span>
+            </div>
+            <h3>C++</h3>
+            <p>Вычислительные алгоритмы, производительные ядра и работа на низком уровне.</p>
+          </article>
+
+          <article class="skill-tile spotlight-card reveal">
+            <div class="skill-head">
+              <span class="skill-code">03 · CS</span>
+              <span class="skill-tag">.NET & Logic</span>
+            </div>
+            <h3>C#</h3>
+            <p>Прикладные сервисы, десктопные утилиты, архитектура приложений и игровая логика.</p>
+          </article>
+
+          <article class="skill-tile spotlight-card reveal">
+            <div class="skill-head">
+              <span class="skill-code">04 · RS</span>
+              <span class="skill-tag">Memory Safe</span>
+            </div>
+            <h3>Rust</h3>
+            <p>Надёжные CLI-инструменты, быстрые сетевые сервисы и безопасная многопоточность.</p>
+          </article>
+
+          <article class="skill-tile spotlight-card reveal">
+            <div class="skill-head">
+              <span class="skill-code">05 · LUA</span>
+              <span class="skill-tag">Embedded</span>
+            </div>
+            <h3>Lua</h3>
+            <p>Встраиваемые скриптовые движки, игровые модификации и кастомные плагины.</p>
+          </article>
+
+          <article class="skill-tile spotlight-card reveal">
+            <div class="skill-head">
+              <span class="skill-code">06 · UI</span>
+              <span class="skill-tag">Frontend</span>
+            </div>
+            <h3>HTML / CSS / JS</h3>
+            <p>Адаптивные сайты, лендинги, портфолио и клиентская часть Telegram Mini Apps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">03 / УСЛУГИ</span>
+          <h2>Направления работы</h2>
+          <p class="header-sub">Цена договорная и зависит от объёма, функционала и сроков.</p>
+        </div>
+
+        <div class="services-grid spotlight-group">
+          <article class="service-card spotlight-card reveal">
+            <div class="service-top">
+              <span class="service-idx">01</span>
+              <span class="price-pill">Цена договорная</span>
+            </div>
+            <h3>Разработка сайтов</h3>
+            <p>Современные лендинги, промо-страницы и веб-сервисы с быстрой загрузкой, анимациями и адаптацией под все экраны.</p>
+            <a href="#contact" class="service-link">Заказать разработку →</a>
+          </article>
+
+          <article class="service-card spotlight-card reveal">
+            <div class="service-top">
+              <span class="service-idx">02</span>
+              <span class="price-pill">Цена договорная</span>
+            </div>
+            <h3>Telegram-боты</h3>
+            <p>Боты любой сложности: приём заказов, базы данных, платежи, рассылки, админ-панели и интеграция сторонних API.</p>
+            <a href="#contact" class="service-link">Заказать бота →</a>
+          </article>
+
+          <article class="service-card spotlight-card reveal">
+            <div class="service-top">
+              <span class="service-idx">03</span>
+              <span class="price-pill">Цена договорная</span>
+            </div>
+            <h3>Telegram Mini Apps</h3>
+            <p>Интерактивные веб-приложения внутри Telegram с нативным интерфейсом, авторизацией и плавной логикой.</p>
+            <a href="#contact" class="service-link">Обсудить Mini App →</a>
+          </article>
+
+          <article class="service-card spotlight-card reveal">
+            <div class="service-top">
+              <span class="service-idx">04</span>
+              <span class="price-pill">Цена договорная</span>
+            </div>
+            <h3>Discord-боты</h3>
+            <p>Кастомные боты для серверов и комьюнити: модерация, тикеты, экономика, логирование и уникальные команды.</p>
+            <a href="#contact" class="service-link">Заказать Discord-бота →</a>
+          </article>
+
+          <article class="service-card spotlight-card reveal">
+            <div class="service-top">
+              <span class="service-idx">05</span>
+              <span class="price-pill">Цена договорная</span>
+            </div>
+            <h3>Сайты-портфолио (как этот)</h3>
+            <p>Уникальные персональные сайты и портфолио для разработчиков, дизайнеров и специалистов с продуманным визуалом и чистым кодом.</p>
+            <a href="#contact" class="service-link">Хочу такое портфолио →</a>
+          </article>
+
+          <article class="service-card spotlight-card reveal">
+            <div class="service-top">
+              <span class="service-idx">06</span>
+              <span class="price-pill">Цена договорная</span>
+            </div>
+            <h3>Приложения (Desktop · PWA · Android)</h3>
+            <p>Десктопные программы для Windows (.exe на Electron, C#, Rust), прогрессивные веб-приложения (PWA) и мобильные сборки под Android с офлайн-работой и системными интеграциями.</p>
+            <a href="#contact" class="service-link">Заказать приложение →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">04 / ПОРТФОЛИО</span>
+          <h2>Примеры работ</h2>
+          <p class="header-sub">Попробуйте интерактивные превью прямо в карточках проектов.</p>
+        </div>
+
+        <div class="projects-grid spotlight-group">
+          <article class="project-card project-wide spotlight-card reveal">
+            <div class="interactive-stage stage-mono">
+              <div class="stage-bar">
+                <div class="stage-dots"><i></i><i></i><i></i></div>
+                <span>MONO Studio Audio Player · v1.9.1</span>
+                <span class="mono-online-tag">● ONLINE</span>
+              </div>
+              <div class="mono-preview-wrap">
+                <button type="button" class="mono-shot-btn" id="openMonoShotBtn" aria-label="Открыть полноразмерный скриншот MONO Studio Audio Player">
+                  <img src="/assets/aistudio/image_d1a5b4f6.png" alt="Интерфейс MONO Studio Audio Player v1.9.1" class="mono-preview-img" />
+                  <span class="mono-shot-hint">Увеличить скриншот ↗</span>
+                </button>
+              </div>
+              <div class="mono-dsp-rack" aria-label="Демо DSP-движка MONO">
+                <div class="mono-dsp-head">
+                  <button type="button" class="mono-play-btn" id="monoPlayBtn" aria-label="Пауза или воспроизведение превью DSP" aria-pressed="true">
+                    <span id="monoPlayIcon">⏸</span>
+                    <span>DSP Preview</span>
+                  </button>
+                  <span class="mono-dsp-readout" id="monoDspReadout">1.00x · Auto-Gain ON · Flat EQ</span>
+                </div>
+                <div class="mono-eq-bars" id="monoEqBars" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="mono-fx-row">
+                  <button type="button" class="mono-fx-btn active" data-mono-preset="flat">Flat</button>
+                  <button type="button" class="mono-fx-btn" data-mono-preset="slowed">Slowed + Reverb</button>
+                  <button type="button" class="mono-fx-btn" data-mono-preset="nightcore">Nightcore</button>
+                  <button type="button" class="mono-fx-btn" data-mono-preset="bass">Deep Bass</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content mono-content">
+              <div class="project-meta">
+                <span>Electron 45 · React 19 · Web Audio DSP · PWA / Android</span>
+                <span class="badge-live">v1.9.1 · Релиз</span>
+              </div>
+              <h3>MONO Studio Audio Player</h3>
+              <p>
+                Студийный кроссплатформенный аудиоплеер (Windows .exe Setup/Portable, Web/PWA и Android) в эстетике Dark Obsidian без рекламы. Мультиисточниковый поиск (SoundCloud v2, YouTube Music, импорт URL, поиск по тексту, русские алиасы и Drag &amp; Drop ID3), 10-полосный параметрический EQ, FX в реальном времени, «Моя волна», LRC-тексты, офлайн-кэш в IndexedDB, Dynamic Island и Discord Rich Presence.
+              </p>
+              <div class="mono-specs">
+                <span>10-Band EQ &amp; Convolver DSP</span>
+                <span>Multi-Source + LRC Lyrics</span>
+                <span>IndexedDB Offline &amp; MONO-PL</span>
+                <span>Dynamic Island &amp; Discord RPC</span>
+              </div>
+              <div class="mono-actions">
+                <button type="button" class="btn btn-primary mono-detail-btn" id="openMonoModalBtn">
+                  <span>Подробнее и скриншот</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-cta">Обсудить похожий софт →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card spotlight-card tilt-card reveal">
+            <div class="interactive-stage stage-site">
+              <div class="stage-bar">
+                <div class="stage-dots"><i></i><i></i><i></i></div>
+                <span>fishi.portfolio</span>
+              </div>
+              <div class="stage-body site-demo">
+                <div class="demo-hero-line">Fishi // Dev</div>
+                <div class="demo-sub-line">Interactive UI · Dark &amp; Light</div>
+                <button type="button" class="demo-mini-btn" id="demoThemeBtn">Переключить тему сайта</button>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>Web · Portfolio</span>
+                <span class="badge-live">Активен</span>
+              </div>
+              <h3>Этот сайт-портфолио</h3>
+              <p>Одностраничный сайт с интерактивным фоновым полем, подсветкой карточек, переключением тем и полной мобильной адаптацией.</p>
+              <a href="#top" class="project-cta">Вернуться в начало ↑</a>
+            </div>
+          </article>
+
+          <article class="project-card spotlight-card tilt-card reveal">
+            <div class="interactive-stage stage-bot">
+              <div class="stage-bar">
+                <div class="stage-dots"><i></i><i></i><i></i></div>
+                <span>@Buradra_bot</span>
+              </div>
+              <div class="stage-body bot-demo">
+                <div class="bot-feed" id="botFeed">
+                  <div class="b-msg b-bot">Привет! Я @Buradra_bot. Нажми команду ниже:</div>
+                </div>
+                <div class="bot-controls">
+                  <button type="button" class="bot-cmd" data-cmd="/start">/start</button>
+                  <button type="button" class="bot-cmd" data-cmd="/help">/help</button>
+                  <button type="button" class="bot-cmd" data-cmd="/status">/status</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>Python · Telegram Bot</span>
+                <span class="badge-live">Работает</span>
+              </div>
+              <h3>Telegram-бот @Buradra_bot</h3>
+              <p>Действующий бот в Telegram с быстрой обработкой команд, продуманными сценариями и стабильной работой.</p>
+              <a href="https://t.me/Buradra_bot" target="_blank" rel="noopener noreferrer" class="project-cta">Открыть @Buradra_bot ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card spotlight-card tilt-card reveal">
+            <div class="interactive-stage stage-tma">
+              <div class="stage-bar">
+                <div class="stage-dots"><i></i><i></i><i></i></div>
+                <span>OlumpTMA · @OlumpTMA_bot</span>
+              </div>
+              <div class="stage-body tma-demo">
+                <div class="tma-q">Задача #14: Найдите остаток 2¹⁰ по mod 7</div>
+                <div class="tma-opts" id="tmaOpts">
+                  <button type="button" class="tma-opt" data-correct="false">1</button>
+                  <button type="button" class="tma-opt" data-correct="true">2</button>
+                  <button type="button" class="tma-opt" data-correct="false">4</button>
+                </div>
+                <div class="tma-status" id="tmaStatus">Выберите ответ для проверки</div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>Telegram Mini App · EdTech</span>
+                <span class="badge-live">Работает</span>
+              </div>
+              <h3>OlumpTMA</h3>
+              <p>Проект по подготовке к олимпиадам в формате Telegram Mini App: база задач, разборы решений и отслеживание личного прогресса.</p>
+              <a href="https://t.me/OlumpTMA_bot" target="_blank" rel="noopener noreferrer" class="project-cta">Открыть @OlumpTMA_bot ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-shell spotlight-card reveal">
+          <div class="contact-left">
+            <span class="section-num">05 / КОНТАКТЫ</span>
+            <h2>Открыт к новым заказам и коллаборациям</h2>
+            <p>Напишите в Telegram или Discord. Расскажите, какой сайт, бот или приложение нужно разработать, и мы обсудим детали и стоимость.</p>
+          </div>
+
+          <div class="contact-right">
+            <a href="https://t.me/LokoToco" target="_blank" rel="noopener noreferrer" class="contact-btn">
+              <div class="c-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+              </div>
+              <div class="c-text">
+                <span class="c-platform">Telegram</span>
+                <strong class="c-handle">@LokoToco</strong>
+              </div>
+              <span class="c-badge">Написать ↗</span>
+            </a>
+
+            <button type="button" class="contact-btn" id="copyDiscordBtn" data-discord="iopossa">
+              <div class="c-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M9 12h.01M15 12h.01M7.5 4.2c1.4-.5 2.9-.8 4.5-.8s3.1.3 4.5.8c1.8 1.9 2.9 4.4 3 7.3-.2 2.9-1.3 5.4-3.1 7.3-1.4.5-2.9.8-4.4.8s-3-.3-4.4-.8c-1.8-1.9-2.9-4.4-3.1-7.3.1-2.9 1.2-5.4 3-7.3z"></path>
+                </svg>
+              </div>
+              <div class="c-text">
+                <span class="c-platform">Discord</span>
+                <strong class="c-handle">iopossa</strong>
+              </div>
+              <span class="c-badge" id="discordCopyLabel">Копировать</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Fishi</span>
+      <span>Сайты · Telegram-боты · Telegram Mini Apps · Discord-боты</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    Никнейм Discord <strong>iopossa</strong> скопирован
+  </div>
+
+  <dialog class="mono-modal" id="monoModal" aria-labelledby="monoModalTitle">
+    <div class="mono-modal-box">
+      <div class="mono-modal-head">
+        <div>
+          <span class="mono-modal-kicker">DESKTOP (WINDOWS .EXE) · WEB / PWA · ANDROID (CAPACITOR)</span>
+          <h3 id="monoModalTitle">MONO Studio Audio Player · v1.9.1</h3>
+        </div>
+        <button type="button" class="icon-btn mono-modal-close" id="closeMonoModalBtn" aria-label="Закрыть обзор MONO">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mono-modal-body">
+        <div class="mono-modal-shot">
+          <img src="/assets/aistudio/image_d1a5b4f6.png" alt="Полноразмерный интерфейс MONO Studio Audio Player v1.9.1" />
+        </div>
+
+        <div class="mono-modal-stack">
+          <strong>Стек и архитектура:</strong> React 19, TypeScript, Vite 8, Tailwind CSS v4, Web Audio API (кастомный DSP-движок), IndexedDB, Express-прокси, Electron 45 + discord-rpc, автосборка NSIS Setup / Portable с проверкой целостности SHA-256 (<code>build-manifest.json</code>).
+        </div>
+
+        <div class="mono-modal-grid">
+          <section class="mono-feature-box">
+            <h4>01 · Multi-Source Audio и поиск</h4>
+            <ul>
+              <li>SoundCloud v2 (прямой HLS/MP3 поток без 30с превью и DRM), YouTube Music IFrame API с авто-фоллбэком, Audius, Jamendo, Internet Archive.</li>
+              <li>Поиск по русским и разговорным алиасам («КиШ» → «Король и Шут», «Цой» → «Кино», «Летов» → «Гражданская Оборона») и приоритет оригиналов без спама/ремиксов.</li>
+              <li>Режим «По тексту» (LRCLIB / Genius), импорт URL (Spotify, Apple Music, YT, SC, Яндекс Музыка, VK) и Drag &amp; Drop файлов/папок с ID3 (MP3, FLAC, WAV, M4A, OGG).</li>
+            </ul>
+          </section>
+
+          <section class="mono-feature-box">
+            <h4>02 · Студийный DSP-движок (Web Audio API)</h4>
+            <ul>
+              <li>10-полосный параметрический EQ (32 Hz – 16 kHz) + Preamp, Bass Boost и 6 пресетов (Flat, Studio, Deep Bass, Vocal, Club, Late Night).</li>
+              <li>Slowed + Reverb (<code>ConvolverNode</code>), Nightcore, энкодер скорости 0.50x–2.00x с отключением <code>preservePitch</code>, Auto-Gain и Crossfade / Gapless.</li>
+              <li>Спектроанализатор (BARS / WAVE / LINE) и микшер фоновых звуков Ambient Mix (дождь, виниловый треск).</li>
+            </ul>
+          </section>
+
+          <section class="mono-feature-box">
+            <h4>03 · Умные функции и персонализация</h4>
+            <ul>
+              <li>«Моя волна» (<code>WaveEngine</code>) на основе истории, лайков/дизлайков, жанров и настройки энергичности/новизны; Vibe Radio по жанру и BPM (включая офлайн).</li>
+              <li>Синхронизированные построчные LRC-тексты (<code>SyncedLyricsView</code>) с автоскроллом и встроенным переводом.</li>
+              <li>Очередь (Play Next, Shuffle, Repeat), «Избранное», чёрный список, режим «Zen Focus» и таймер сна.</li>
+            </ul>
+          </section>
+
+          <section class="mono-feature-box">
+            <h4>04 · Офлайн, бэкапы и шеринг</h4>
+            <ul>
+              <li>Полный офлайн-кэш треков в IndexedDB с автоопределением статуса <code>ONLINE / OFFLINE</code> и вкладками «Офлайн-медиатека» и «Офлайн-плейлисты».</li>
+              <li>Шеринг плейлистов (<code>PlaylistSerializer v2</code>): коды <code>MONO-PL:...</code>, диплинки <code>mono://playlist/...</code>, файлы <code>.mono.json</code> и QR-коды.</li>
+              <li>Полный <code>ProfileBackup</code> и локальная аналитика <code>MONO Stats</code> (время, топ-5 артистов, форматы, объём кэша).</li>
+            </ul>
+          </section>
+
+          <section class="mono-feature-box mono-feature-wide">
+            <h4>05 · Фишки Windows Electron и защита сборки</h4>
+            <ul>
+              <li>Безрамочное окно, Always-on-Top <strong>Dynamic Island</strong> поверх всех приложений и игр, компактный мини-плеер и Discord Rich Presence («Слушает MONO»).</li>
+              <li>Настраиваемые модули интерфейса («Блоки»), горячие клавиши (<code>/</code>, <code>M</code>, стрелки) и проверка цифровой печати целостности (<code>integrity.cjs</code> / <code>sealBuild.cjs</code>).</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/script.js"></script>
+</body>
+</html>
